@@ -1,0 +1,58 @@
+# Third-party clones, binaries and data kept locally only
+repos/
+weights/
+models/
+videos/
+photos/
+datasets/
+firmware_backups/
+logs/
+docs/*.pdf
+
+# Model files
+*.mlpackage/
+*.mlmodel
+*.pt
+*.pth
+*.onnx
+*.safetensors
+*.bin
+*.hex
+*.elf
+
+# Runtime game state (settings.json stays tracked)
+chessbot/memory/games/
+chessbot/memory/current_game.txt
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Xcode
+xcuserdata/
+*.xcuserstate
+DerivedData/
+build/
+
+# Media
+*.mp4
+*.mov
+*.heic
+
+# Secrets and local config
+.env*
+*.pem
+*.key
+*.p12
+*.mobileprovision
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+
+# Nested Xcode-created git repo (template commit only); source not tracked here until it is folded in
+ios_app/uArmVision/uArmVision/
