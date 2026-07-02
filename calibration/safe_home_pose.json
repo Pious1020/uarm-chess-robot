@@ -1,0 +1,9 @@
+{
+  "note": "operator-set TABLE-CLEARING neutral home pose, servos limp",
+  "adc": {
+    "rot": 373,
+    "left": 529,
+    "right": 41,
+    "hand": 492
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "servo": 3,
+  "key": "hand",
+  "center_us": 1500,
+  "baseline": "R rot=355 left=310 right=248 hand=48 att=0000 cur=1500,1500,1500,1500 tgt=1500,1500,1500,1500",
+  "pairs": [
+    [
+      1440,
+      54
+    ],
+    [
+      1470,
+      57
+    ],
+    [
+      1500,
+      55
+    ],
+    [
+      1530,
+      63
+    ],
+    [
+      1560,
+      61
+    ]
+  ],
+  "us_range": [
+    1440,
+    1560
+  ],
+  "adc_range": [
+    54,
+    61
+  ],
+  "slope_adc_per_us": 0.0583,
+  "direction": "increasing"
+}

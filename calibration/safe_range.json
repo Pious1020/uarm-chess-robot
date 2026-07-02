@@ -1,0 +1,34 @@
+{
+  "stamp": "20260704_002135",
+  "note": "hand-taught feasible ADC envelope; servos limp",
+  "joints": {
+    "rot": {
+      "servo": 0,
+      "adc_min": 46,
+      "adc_max": 650,
+      "safe_adc_min": 64,
+      "safe_adc_max": 632,
+      "span_adc": 604
+    },
+    "left": {
+      "servo": 1,
+      "adc_min": 72,
+      "adc_max": 651,
+      "safe_adc_min": 89,
+      "safe_adc_max": 634,
+      "span_adc": 579
+    },
+    "right": {
+      "servo": 2,
+      "adc_min": 6,
+      "adc_max": 152,
+      "safe_adc_min": 10,
+      "safe_adc_max": 148,
+      "span_adc": 146
+    }
+  },
+  "hand_open_loop_adc_seen": {
+    "min": 47,
+    "max": 48
+  }
+}
