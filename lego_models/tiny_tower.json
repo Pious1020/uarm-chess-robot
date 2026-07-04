@@ -1,0 +1,77 @@
+[
+  {
+    "model_name": "tiny_tower",
+    "step_number": 1,
+    "required_parts": [
+      {
+        "part_id": "3003",
+        "description": "2x2 brick",
+        "color": "red",
+        "quantity": 1
+      }
+    ],
+    "target_placements": [
+      {
+        "part_id": "3003",
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "rotation": 0,
+        "connection_type": "stud"
+      }
+    ],
+    "verification_requirements": [
+      "red brick present at (0,0,0)"
+    ]
+  },
+  {
+    "model_name": "tiny_tower",
+    "step_number": 2,
+    "required_parts": [
+      {
+        "part_id": "3003",
+        "description": "2x2 brick",
+        "color": "blue",
+        "quantity": 1
+      }
+    ],
+    "target_placements": [
+      {
+        "part_id": "3003b",
+        "x": 16,
+        "y": 0,
+        "z": 0,
+        "rotation": 0,
+        "connection_type": "adjacent"
+      }
+    ],
+    "verification_requirements": [
+      "blue brick adjacent to red"
+    ]
+  },
+  {
+    "model_name": "tiny_tower",
+    "step_number": 3,
+    "required_parts": [
+      {
+        "part_id": "3003",
+        "description": "2x2 brick",
+        "color": "green",
+        "quantity": 1
+      }
+    ],
+    "target_placements": [
+      {
+        "part_id": "3003g",
+        "x": 0,
+        "y": 0,
+        "z": 9.6,
+        "rotation": 0,
+        "connection_type": "stack"
+      }
+    ],
+    "verification_requirements": [
+      "green brick stacked on red"
+    ]
+  }
+]
