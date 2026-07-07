@@ -1,0 +1,7 @@
+{
+  "arm_plays": "white",
+  "engine_skill": 20,
+  "engine_movetime_s": 0.3,
+  "board_orientation_deg": 0,
+  "travel_speed": "slow"
+}
