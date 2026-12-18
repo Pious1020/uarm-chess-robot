@@ -1,0 +1,24 @@
+{
+  "features": {
+    "handovers": true,
+    "issues": true,
+    "reviews": true,
+    "roadmap": true,
+    "tickets": true
+  },
+  "language": "unknown",
+  "project": "uarm-lego-builder",
+  "type": "generic",
+  "version": 2,
+  "recipeOverrides": {
+    "codexReviewBackends": [
+      "lenses"
+    ],
+    "maxTicketsPerSession": 0,
+    "reviewBackends": [
+      "lenses",
+      "agent"
+    ],
+    "handoverInterval": 3
+  }
+}
